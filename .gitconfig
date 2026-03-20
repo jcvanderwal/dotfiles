@@ -1,0 +1,10 @@
+[user]
+	name = Jeroen van der Wal
+	email = jcvanderwal@gmail.com
+[push]
+	autoSetupRemote = true
+[core]
+	excludesfile = /home/jvanderwal/.gitignore_global
+	editor = vim
+[init]
+	defaultBranch = main

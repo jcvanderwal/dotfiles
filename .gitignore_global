@@ -1,0 +1,25 @@
+# IDE and Editor folders
+.vscode/
+.idea/
+.vs/
+
+# GitHub specific
+.github/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Other common IDE files
+*.swp
+*.swo
+*~
+
+
+#
+.mvn/
+.profile/
+.kiro/
+.sdkmanrc
+.env
+
