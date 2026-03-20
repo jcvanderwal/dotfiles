@@ -179,6 +179,7 @@ alias gd="git diff"
 alias mci="mvn clean install"
 alias mcis="mvn clean install -DskipTests"
 alias q="kiro-cli"
+alias t='tmux new-session -A -s main'
 alias ij="ideau . &>/dev/null &"
 
 
